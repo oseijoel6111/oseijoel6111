@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
- <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0B8BC8&center=true&vCenter=true&width=500&lines=Senior+Full-Stack+Engineer;Scalable+Systems+%7C+Microservices+%7C+Cloud;9%2B+Years+Experience;Clean+Code+Advocate+%7C+Mentor" />
+ <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0B8BC8&center=true&vCenter=true&width=600&lines=Senior+Full-Stack+Engineer;Scalable+Systems+%7C+Microservices+%7C+Cloud;7%2B+Years+Experience;Clean+Code+Advocate+%7C+Mentor" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I’m a **Senior Software Engineer** with **9+ years of experience** designing and building scalable applications across multiple domains including fintech, e-learning, and real-time systems.
+I’m a **Senior Software Engineer** with **7+ years of experience** designing and building scalable applications across multiple domains including fintech, e-learning, and real-time systems.
 
 I specialize in:
 - ⚡ Designing **high-performance backend systems**
